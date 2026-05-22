@@ -1,0 +1,11 @@
+{
+  "explicit_reasoning": true,
+  "structured_output": true,
+  "tool_separation": true,
+  "conversation_loop": true,
+  "instructional_framing": true,
+  "internal_self_checks": false,
+  "reasoning_type_awareness": false,
+  "fallbacks": true,
+  "overall_clarity": "The prompt is very clear and robust, providing specific instructions for output and handling of tool results. It explicitly defines the role and expected output format, which greatly aids in structured reasoning. It also includes a specific precision rule for dates and versions, which is a good example of detailed instruction. However, it lacks explicit instructions for internal self-checks or tagging reasoning types."
+}

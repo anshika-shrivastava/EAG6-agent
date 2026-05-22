@@ -1,0 +1,11 @@
+{
+  "explicit_reasoning": false,
+  "structured_output": true,
+  "tool_separation": true,
+  "conversation_loop": true,
+  "instructional_framing": true,
+  "internal_self_checks": true,
+  "reasoning_type_awareness": false,
+  "fallbacks": true,
+  "overall_clarity": "The prompt is exceptionally clear and robust, with strong structured output and tool separation. It includes good anti-loop and precision rules which act as self-checks and fallbacks. However, it lacks explicit instructions for step-by-step reasoning or tagging reasoning types."
+}
